@@ -1,0 +1,4 @@
+tests/
+vitest.config.ts
+deploy.zip
+*.tsbuildinfo
